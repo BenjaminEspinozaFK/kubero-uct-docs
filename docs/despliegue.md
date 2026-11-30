@@ -260,6 +260,18 @@ DATABASE_URL=postgres://mi_usuario:CONTRASENA_DEL_PROYECTO@server-postgres:5432/
 
 Reemplaza usuario, contraseña y nombre de base por los del complemento. El host debe coincidir con el que muestra la tarjeta del complemento: con el nombre por defecto y una app llamada `server2`, es `server2-postgres`. Guarda con **Actualizar** y revisa los registros del backend para confirmar la conexión.
 
+### Datos de conexión y respaldo de la base
+
+En la pestaña **Resumen** de la app, el mapa muestra el addon de PostgreSQL. Abre **Cómo conectarse** para ver el host, el puerto, la base, el usuario y una URL lista para copiar con **Copiar URL**. La contraseña no se muestra: en la URL aparece como `<PASSWORD>` y la reemplazas por la que definiste en el addon.
+
+Con permiso para editar la app, el addon también muestra **Descargar respaldo**. Descarga un volcado de la base (`pg_dump`) en un archivo `.sql`, que puedes restaurar con `psql`. Úsalo antes de eliminar el addon: al eliminarlo se borran sus datos. Cada descarga queda registrada en la **Actividad**.
+
+::: warning Datos personales
+El respaldo contiene todos los datos de la base. Guárdalo en un lugar privado y no lo subas al repositorio.
+:::
+
+Si la app no se conecta o no levanta, sigue [Mi app no levanta](guias/mi-app-no-levanta.md). Para proyectos con migraciones, revisa las guías de [FastAPI + PostgreSQL](guias/fastapi-postgres.md) y [Node + PostgreSQL](guias/node-postgres.md).
+
 ## Crear el frontend
 
 Una vez que el backend se conecte a su base de datos, crea la app del frontend en el mismo pipeline siguiendo los pasos anteriores, con su propia imagen, puerto y dominio. Después conecta ambas apps como se indica a continuación.

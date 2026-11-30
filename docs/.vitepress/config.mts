@@ -35,6 +35,14 @@ export default defineConfig({
         ]
       },
       {
+        text: 'Guías',
+        items: [
+          { text: 'FastAPI + PostgreSQL con migraciones', link: '/guias/fastapi-postgres' },
+          { text: 'Node + PostgreSQL', link: '/guias/node-postgres' },
+          { text: 'Mi app no levanta', link: '/guias/mi-app-no-levanta' },
+        ],
+      },
+      {
         text: 'Profesores',
         items: [
           { text: 'Gestión de equipos y usuarios', link: '/profesores' },

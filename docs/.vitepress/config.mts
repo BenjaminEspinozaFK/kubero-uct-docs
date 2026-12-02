@@ -40,6 +40,7 @@ export default defineConfig({
           { text: 'FastAPI + PostgreSQL con migraciones', link: '/guias/fastapi-postgres' },
           { text: 'Node + PostgreSQL', link: '/guias/node-postgres' },
           { text: 'Mi app no levanta', link: '/guias/mi-app-no-levanta' },
+          { text: 'Apps desde plantillas', link: '/guias/plantillas' },
         ],
       },
       {
